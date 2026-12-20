@@ -1,0 +1,4 @@
+#:schema https://oxagen.sh/schemas/workspace/v1.json
+schema = "workspace/v1"
+organization = "oxagen"
+workspace = "steering-sandbox"
